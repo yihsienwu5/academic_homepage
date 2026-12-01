@@ -1,189 +1,108 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Yi-Hsien Wu
+  label: Postdoctoral Researcher, QuTech, TU Delft
+  email: Y.H.Wu@tudelft.nl
+  location: Delft, the Netherlands
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Experimental physicist working on silicon spin qubits, focusing on high-fidelity quantum control, noise characterization in multi-qubit devices, and quantum error-correction primitives in spin-shuttling architectures.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    - network: ORCID
+      username: 0009-0002-4137-989X
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
+      - institution: National Taiwan University
+        location: Taipei, Taiwan
         area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        degree: Ph.D. in Physics
+        start_date: 2018-09
+        end_date: 2025-07
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: _Si/SiGe Spin Qubit Operations with Fidelities Above the Fault-Tolerant Threshold_"
+          - Transferred from the M.S. program to the direct-entry Ph.D. program in 2020
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
+      - institution: National Central University
+        location: Chungli, Taiwan
         area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+        degree: B.S. in Physics
+        start_date: 2013-09
+        end_date: 2018-06
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Vandersypen Lab, QuTech, TU Delft
+        position: Postdoctoral Researcher
+        location: Delft, the Netherlands
+        start_date: 2025-09
+        end_date: present
         highlights:
-          - Relativity
-          - Description 2.
+          - "Advisor: Prof. Lieven Vandersypen"
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Quantum Functional System Research Group, RIKEN
+        position: International Program Associate (Visiting Ph.D. Researcher)
+        location: Wako, Japan
+        start_date: 2021-11
+        end_date: 2024-11
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Advisor: Prof. Seigo Tarucha"
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Department of Physics, National Taiwan University
+        position: Teaching Assistant
+        location: Taipei, Taiwan
+        start_date: 2018
+        end_date: 2021
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Courses: General Physics; Introduction to Quantum Information; Quantum Computing Algorithms and Applications"
 
     Awards:
-      - title: Nobel Prize in Physics
+      - title: Poster Presentation Award for Young Researchers
         authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+          - "Quantum Innovation 2024"
+        date: 2024-10-21
+        awarder: Quantum Innovation 2024, Tokyo
+        summary: "Poster: 99.99% Fidelity Quantum Gates via Pulse Shaping in Five-Qubit Spin Device"
 
-      - title: Max Planck Medal
+      - title: International Program Associate (IPA) Fellowship
         authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+          - "RIKEN"
+        date: 2021-11
+        awarder: RIKEN (Nov. 2021 – Nov. 2024)
+        summary: Competitive fellowship supporting international Ph.D. candidates conducting joint thesis research at RIKEN.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Higher Education SPROUT Direct-Entry Doctoral Scholarship
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - "National Taiwan University"
+        date: 2020-09
+        awarder: National Taiwan University (Sep. 2020 – Jul. 2023)
+        summary: Merit scholarship supporting students pursuing direct-entry doctoral degrees at National Taiwan University.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+    Presentations:
+      - bullet: "**Oral Plenary**, Quantum Matter 2026, Barcelona, Spain (Apr. 2026). _Weight-four parity checks with silicon spin qubits_"
+      - bullet: "**Contributed Talk**, 13th Workshop on Semiconductor/Superconductor Quantum Coherence Effect and Quantum Information (Sep. 2024). _99.99% fidelity quantum gates with pulse shaping in five-qubit spin device_"
+      - bullet: "**Contributed Talk**, 12th Workshop on Semiconductor/Superconductor Quantum Coherence Effect and Quantum Information (Sep. 2023). _Hamiltonian Phase Error in Resonantly Driven CNOT Gate Above the Fault-Tolerant Threshold_"
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+    Posters:
+      - bullet: "Quantum Innovation 2024, Tokyo, Japan (Oct. 2024). _99.99% Fidelity Quantum Gates via Pulse Shaping in Five-Qubit Spin Device_"
+      - bullet: "Silicon Quantum Electronics Workshop 2024, Davos, Switzerland (Sep. 2024). _Benchmarking Single-Qubit Gate with 99.99% Fidelity via Pulse Shaping in a Five-Qubit Spin Qubit Device_"
+      - bullet: "Silicon Quantum Electronics Workshop 2023, Kyoto, Japan (Oct.–Nov. 2023). _Hamiltonian Phase Error in Resonantly Driven CNOT Gate Above the Fault-Tolerant Threshold_"
+      - bullet: "Spin Qubit 5, Pontresina, Switzerland (Sep. 2022). _Optimizing Two-Qubit Gates of Si/SiGe Spin Qubit using Information Provided by Gate Set Tomography_"
+      - bullet: "International Workshop on Quantum Computing, Taiwan (Aug.–Sep. 2020). _Effects of Different Kinds of Noise on Randomized Benchmarking Gate Fidelity_"
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Experimental
+        icon: fa-solid fa-flask
+        keywords: "Dilution refrigerator operation (mK), high-frequency microwave control and readout, AWGs, VNAs, low-noise transport and single-shot readout, qubit operation and quantum information experiments, spin qubit fabrication"
+
+      - name: Simulation & Software
+        icon: fa-solid fa-code
+        keywords: "Python (NumPy, SciPy, Matplotlib, lmfit), quantum operation and noise simulations (QuTiP), LTspice, KLayout"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
+      - name: Chinese
+        summary: "Native"
 
       - name: English
-        summary: "Fluent"
+        summary: "Professional working proficiency"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Japanese
+        summary: "Intermediate"
