@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://yihsienwu5.github.io/yihsienwu_homepage/sitemap.xml
+Sitemap: https://yihsienwu5.github.io/academic_homepage/sitemap.xml
